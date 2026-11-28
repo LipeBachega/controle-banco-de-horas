@@ -1,0 +1,68 @@
+{
+  "name": "banco-de-horas",
+  "version": "1.0.0",
+  "description": "Sistema simplificado de banco de horas",
+  "main": "./out/main/index.js",
+  "author": {
+    "name": "Luiz Felipe Bacheha Bottacin",
+    "email": "lipe.bachega@outlook.com"
+  },
+  "license": "MIT",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "start": "electron-vite preview",
+    "build": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json && electron-vite build",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
+    "dist": "npm run build && electron-builder",
+    "dist:linux": "npm run build && electron-builder --linux"
+  },
+  "build": {
+    "appId": "com.bancohoras.app",
+    "productName": "Banco de Horas",
+    "directories": {
+      "output": "release"
+    },
+    "npmRebuild": false,
+    "files": [
+      "!**/.vscode/*",
+      "!src/**/*",
+      "!electron.vite.config.{js,ts,mjs,cjs}",
+      "!{.env,.env.*,.npmrc,package-lock.json}",
+      "!{tsconfig.json,tsconfig.base.json,tsconfig.node.json,tsconfig.web.json}",
+      "!release/*"
+    ],
+    "asarUnpack": [
+      "**/*.node"
+    ],
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Office",
+      "icon": "build/icon.png",
+      "syncDesktopName": true
+    }
+  },
+  "dependencies": {
+    "lucide-react": "^1.83.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sequelize": "^6.37.8",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2"
+  },
+  "homepage": "https://github.com/luizfbb/banco-de-horas",
+  "desktopName": "banco-de-horas.desktop"
+}
