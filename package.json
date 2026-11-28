@@ -42,6 +42,9 @@
       "category": "Office",
       "icon": "build/icon.png",
       "syncDesktopName": true
+    },
+    "appImage": {
+      "artifactName": "Banco-de-Horas-${version}-${arch}.${ext}"
     }
   },
   "dependencies": {
@@ -63,6 +66,6 @@
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   },
-  "homepage": "https://github.com/luizfbb/banco-de-horas",
+  "homepage": "https://github.com/LipeBachega/controle-banco-de-horas",
   "desktopName": "banco-de-horas.desktop"
 }

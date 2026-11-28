@@ -19,15 +19,19 @@ Baixe a versão mais recente em [Releases](https://github.com/LipeBachega/contro
 
 ### AppImage (qualquer distro)
 
+O GitHub substitui espaços por pontos no nome do arquivo, então o download da versão 1.0.0 aparece como `Banco.de.Horas-1.0.0.AppImage`.
+
 ```bash
-chmod +x "Banco de Horas-1.0.0.AppImage"
-./"Banco de Horas-1.0.0.AppImage"
+chmod +x "Banco.de.Horas-1.0.0.AppImage"
+./"Banco.de.Horas-1.0.0.AppImage"
 ```
+
+Se o nome do seu arquivo for diferente, ajuste os comandos. A partir das próximas versões, o nome será `Banco-de-Horas-<versao>-<arch>.AppImage`.
 
 Se aparecer um erro de FUSE (comum em algumas distros), execute:
 
 ```bash
-./"Banco de Horas-1.0.0.AppImage" --appimage-extract-and-run
+./"Banco.de.Horas-1.0.0.AppImage" --appimage-extract-and-run
 ```
 
 Também é possível dar duplo clique no arquivo depois de marcar a permissão de execução.
